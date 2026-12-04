@@ -7,7 +7,7 @@ import org.springframework.boot.context.properties.bind.DefaultValue;
 public record S3Properties(
     @DefaultValue("http://localhost:9000") String endpoint,
     @DefaultValue("crawler-bucket") String bucket,
-    @DefaultValue("minioadmin") String accessKeyId,
-    @DefaultValue("minioadmin") String secretAccessKey
+    String accessKeyId,
+    String secretAccessKey
 ) {
 }

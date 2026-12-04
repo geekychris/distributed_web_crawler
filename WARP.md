@@ -193,14 +193,14 @@ CASSANDRA_CONTACT_POINTS=localhost:30042
 # S3/MinIO (Docker Compose)
 S3_ENDPOINT=http://localhost:9000
 S3_BUCKET=crawler-bucket
-AWS_ACCESS_KEY_ID=minioadmin
-AWS_SECRET_ACCESS_KEY=minioadmin
+S3_ACCESS_KEY=<your-minio-access-key>
+S3_SECRET_KEY=<your-minio-secret-key>
 
 # S3/MinIO (Kubernetes NodePort)
 S3_ENDPOINT=http://localhost:30000
 S3_BUCKET=crawler-bucket
-AWS_ACCESS_KEY_ID=minioadmin
-AWS_SECRET_ACCESS_KEY=minioadmin
+S3_ACCESS_KEY=<your-minio-access-key>
+S3_SECRET_KEY=<your-minio-secret-key>
 ```
 
 ## Testing Strategy

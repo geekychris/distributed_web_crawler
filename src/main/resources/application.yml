@@ -67,8 +67,8 @@ cassandra:
 s3:
   endpoint: http://localhost:9000
   bucket: crawler-bucket
-  access-key-id: minioadmin
-  secret-access-key: minioadmin
+  access-key-id: ${S3_ACCESS_KEY}
+  secret-access-key: ${S3_SECRET_KEY}
 
 logging:
   level:
