@@ -203,8 +203,9 @@ CASSANDRA_KEYSPACE=crawler
 # S3/MinIO Configuration
 S3_ENDPOINT=http://localhost:9000
 S3_BUCKET=crawler-bucket
-AWS_ACCESS_KEY_ID=minioadmin
-AWS_SECRET_ACCESS_KEY=minioadmin
+# Required, no default; see .env.example (docker-compose reads .env)
+S3_ACCESS_KEY=<your-minio-access-key>
+S3_SECRET_KEY=<your-minio-secret-key>
 ```
 
 ## Running Locally with Docker Compose
